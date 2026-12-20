@@ -1,0 +1,23 @@
+﻿{
+    "port":  5041,
+    "title":  "File Tools",
+    "desc":  "Файловый центр: дубли, переименование, очистка — всё в одном окне.",
+    "tools":  {
+                  "dup":  {
+                              "port":  5030,
+                              "script":  "duplicate_finder.py",
+                              "name":  "Duplicate Finder"
+                          },
+                  "ren":  {
+                              "port":  5031,
+                              "script":  "batch_renamer.py",
+                              "name":  "Batch Renamer"
+                          },
+                  "cln":  {
+                              "port":  5032,
+                              "script":  "temp_cleaner.py",
+                              "name":  "Temp Cleaner"
+                          }
+              },
+    "file":  "file_tools.py"
+}
