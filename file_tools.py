@@ -24,7 +24,9 @@ TOOLS = {
     "ren": {"name": "Batch Renamer", "port": 5031, "script": "batch_renamer.py"},
     "cln": {"name": "Temp Cleaner", "port": 5032, "script": "temp_cleaner.py"},
     "pdf": {"name": "PDF ↔ DOCX", "port": 5045, "script": "pdf_docx_converter.py", "urlfile": True},
-    "meta": {"name": "Meta Cleaner", "port": 5046, "script": "office_meta_cleaner.py", "urlfile": True}
+    "meta": {"name": "Meta Cleaner", "port": 5046, "script": "office_meta_cleaner.py", "urlfile": True},
+    "enc": {"name": "Encoding Converter", "port": 5033, "script": "encoding_converter.py"},
+    "spl": {"name": "File Splitter", "port": 5034, "script": "file_splitter.py"}
 }
 procs = {}
 procs_lock = threading.Lock()
@@ -109,6 +111,8 @@ HTML = r"""<!DOCTYPE html>
   <div class="item" id="item-cln" onclick="pick('cln', 5032)"><span class="dot"></span>Temp Cleaner</div>
   <div class="item" id="item-pdf" onclick="pick('pdf', 5045)"><span class="dot"></span>PDF ↔ DOCX</div>
   <div class="item" id="item-meta" onclick="pick('meta', 5046)"><span class="dot"></span>Meta Cleaner</div>
+  <div class="item" id="item-enc" onclick="pick('enc', 5033)"><span class="dot"></span>Encoding Converter</div>
+  <div class="item" id="item-spl" onclick="pick('spl', 5034)"><span class="dot"></span>File Splitter</div>
   <div class="hint">Все утилиты — локально (127.0.0.1).<br>Закрыли вкладку — всё выключается само.</div>
 </div>
 <iframe id="frame"></iframe>
